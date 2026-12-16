@@ -1,6 +1,6 @@
 # pwsh-scripts
 
-Admin scripts I keep around for Microsoft 365, Entra ID, Intune and Exchange Online work. Mostly PowerShell, plus a few odds and ends.
+Admin scripts I keep around. Mostly PowerShell, plus a few odds and ends.
 
 Most scripts expect an existing `Connect-MgGraph` and/or `Connect-ExchangeOnline` session unless noted.
 
@@ -53,5 +53,4 @@ Most scripts expect an existing `Connect-MgGraph` and/or `Connect-ExchangeOnline
 Not everything here is mine. Adding these here for my own use so I don't have to dig for them again in the future.
 
 - `sharepointSizeBreakdown.ps1`: Full credit goes to AdminDroid / o365reports.com. Source: https://o365reports.com/2024/06/25/list-all-document-library-in-spo-using-powershell/
-- `desktop switcher.ahk`: Full credit goes to pmb6tz/windows-desktop-switcher (MIT). Source: https://github.com/pmb6tz/windows-desktop-switcher
 - `offboarding.ps1`: Based on Kelvin Tegelaar's CyberDrain offboarding script, updated to use Microsoft Graph cmdlets. Source: https://cyberdrain.com/automating-with-powershell-quickly-offboarding-a-m365-user/
