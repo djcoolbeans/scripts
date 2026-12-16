@@ -2,8 +2,6 @@
 
 Admin scripts I keep around for Microsoft 365, Entra ID, Intune and Exchange Online work. Mostly PowerShell, plus a few odds and ends.
 
-Emails, tenant names, device IDs and tokens have been replaced with placeholders (`user@example.com`, `yourtenant`, `##APITOKENHERE##`). Fill in your own before running.
-
 Most scripts expect an existing `Connect-MgGraph` and/or `Connect-ExchangeOnline` session unless noted.
 
 ## Entra ID / Graph
@@ -49,7 +47,6 @@ Most scripts expect an existing `Connect-MgGraph` and/or `Connect-ExchangeOnline
 | --- | --- |
 | `jiraExport.py` | Python. Pulls Jira Cloud config (projects, issue types, fields, workflow/screen/permission/notification schemes) through the REST API and saves each as JSON and CSV. |
 | `pingall.sh` | Pings each IP in `~/list.txt` and prints which are up or down. |
-| `desktop switcher.ahk` | AutoHotkey v1. Maps F1 to F4 to Windows virtual desktops 1 to 4. |
 
 ## Credits
 
